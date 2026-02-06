@@ -1,0 +1,6 @@
+## Como executar o projeto
+
+1. Abrir a pasta do projeto no VS Code
+2. Instalar a extensão Live Server
+3. Clicar com o botão direito em `index.html`
+4. Selecionar "Open with Live Server"
