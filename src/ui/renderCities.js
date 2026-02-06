@@ -1,4 +1,4 @@
-// 🔹 cria o HTML de UMA cidade
+
 const cityTemplate = (city) => {
   // Escapar aspas no JSON para evitar quebra do HTML
   const cityJson = JSON.stringify(city).replace(/"/g, '&quot;');

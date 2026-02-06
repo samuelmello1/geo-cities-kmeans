@@ -1,6 +1,20 @@
-## Como executar o projeto
+# Geo Cities K-means
 
-1. Abrir a pasta do projeto no VS Code
+Projeto front-end que consome a API GeoDB Cities de forma assíncrona,
+armazenando os dados no IndexedDB e realizando clusterização K-means
+usando Web Workers.
+
+## Tecnologias
+- JavaScript (ES Modules)
+- Web Workers
+- IndexedDB
+- Live Server (para execução local)
+
+## Como executar
+1. Abrir a pasta no VS Code
 2. Instalar a extensão Live Server
 3. Clicar com o botão direito em `index.html`
 4. Selecionar "Open with Live Server"
+5. Ficar atento ao limite de request diárias da API
+
+link do repositório: https://github.com/samuelmello1/geo-cities-kmeans

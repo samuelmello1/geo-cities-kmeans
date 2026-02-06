@@ -1,5 +1,3 @@
-// 📄 algorithms/distance.js
-
 /**
  * Calcula a distância euclidiana entre dois pontos no espaço 3D
  * (latitude, longitude, população normalizada)

@@ -1,5 +1,3 @@
-// 📄 main.js (VERSÃO COMPLETA)
-
 import { createGeoDBClient } from "./api/geodb.js";
 import { renderSelectedCities } from "./ui/renderSelected.js";
 import { renderClusters, clearClusters } from "./ui/renderClusters.js";
